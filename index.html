@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#080d14">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22 fill=%22%23c7f36b%22%3EN%3C/text%3E%3C/svg%3E">
+  <title>Night Signal — After-hours</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Night Signal home"><span class="brand-mark">NS<span>_</span></span><span class="brand-copy">NIGHT<br>SIGNAL</span></a>
+      <div class="top-meta"><span class="live-dot"></span><span>APARTMENT 4B</span><span class="meta-divider">/</span><span id="clock">01:17 AM</span><span class="meta-divider">/</span><span class="weather">RAIN OUTSIDE <i>✳</i></span></div>
+      <button class="sound-button" id="listenButton" type="button"><span class="sound-icon">◖))</span><span>LISTEN</span></button>
+    </header>
+
+    <section class="hero-row">
+      <div><div class="eyebrow"><span>AFTER-HOURS SIMULATION</span><span class="eyebrow-line"></span><span>NO. <b id="shift-number">01</b></span></div>
+        <h1>The walls are <em>thin.</em></h1>
+        <p class="subtitle">One long night. A rooted phone. The whole building on the other side of the glass.</p></div>
+      <div class="hero-status"><span class="status-label">YOUR SETUP</span><div class="device-status"><span class="android-icon">◈</span><div><b>PIXEL 4A <span class="rooted">ROOTED</span></b><small>Airplane mode · tethered</small></div><span class="battery"><i></i></span></div></div>
+    </section>
+
+    <section class="dashboard">
+      <aside class="left-column">
+        <div class="window-card">
+          <div class="card-heading"><div><span class="section-kicker">THE COURTYARD</span><h2>Across the way</h2></div><button class="window-toggle" id="windowButton" aria-label="Look out the window"><span>↗</span> <b>LOOK OUT</b></button></div>
+          <div class="window-scene" id="windowScene" role="img" aria-label="Rainy apartment courtyard at night, with neighbors visible in lit windows">
+            <div class="rain-layer"></div><div class="moon"></div><div class="building building-back"><div class="window-lit"></div><div class="window-lit dim"></div><div class="window-lit"></div><div class="window-lit dim"></div><div class="window-lit warm"></div><div class="window-lit"></div></div>
+            <div class="building building-front"><div class="floor"><div class="apt-window warm"><span class="person person-left"></span><span class="lamp"></span></div><div class="apt-window blue"><span class="person person-right"></span><span class="screen-glow"></span></div></div><div class="floor"><div class="apt-window dark"></div><div class="apt-window warm"><span class="person person-sitting"></span></div></div><div class="floor"><div class="apt-window blue"></div><div class="apt-window warm"><span class="person person-right"></span></div></div><div class="floor"><div class="apt-window warm"><span class="person person-left"></span></div><div class="apt-window dark"></div></div></div>
+            <div class="window-frame"><i></i><i></i><b></b><strong></strong></div><div class="window-glass"></div>
+            <div class="window-label"><span class="pulse-dot"></span><span id="window-caption">4C — someone still awake</span><span class="coords">- 3°</span></div>
+            <div class="look-note" id="lookNote"><span>YOU CATCH A GLIMPSE</span><p>Someone across the courtyard closes their blinds. The glow from their screen disappears.</p><button id="closeLook" aria-label="Close window note">×</button></div>
+          </div>
+          <div class="neighbor-quote"><span class="quote-mark">“</span><p id="neighborLine">Could you turn that thing down? It's buzzing through the wall again.</p><span class="quote-source">MRS. ALVAREZ · 4C</span></div>
+        </div>
+        <div class="small-stats">
+          <div class="stat-box"><span class="stat-title">CASH</span><b id="cashValue">$000</b><small>GOAL <span>$250</span></small></div>
+          <div class="stat-box heat-box"><span class="stat-title">HEAT</span><b><span id="heatValue">08</span><small>%</small></b><div class="heat-track"><i id="heatBar"></i></div></div>
+          <div class="stat-box"><span class="stat-title">NIGHT</span><b id="nightValue">01<span class="night-suffix"> / 03</span></b><small>UNTIL SUNRISE</small></div>
+        </div>
+      </aside>
+
+      <section class="console-card" aria-live="polite">
+        <div class="console-top"><div><span class="section-kicker">THE CONSOLE</span><h2 id="consoleTitle">Pick up the signal</h2></div><div class="connection"><span></span> LOCAL MESH <b>●</b></div></div>
+        <div id="gameContent"></div>
+      </section>
+    </section>
+    <footer><span><b>NS//SIM</b> &nbsp; A FICTIONAL STORY ABOUT A REAL CHOICE</span><span>RAIN ON GLASS · 01:17 AM</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="game.js"></script>
+</body>
+</html>
